@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity bill Calculator</title>
+    <link rel="stylesheet" href="./elecbill.css">
+</head>
+<body>
+  <div class="container">
+    <div class="calc-box">
+      <h2 style="text-align:center">Electricity Bill Calculator</h2>
+      <h3 style="text-align : center"> Name:Teja Sree  Id number: 2500030347</h3>
+      <table border="7">
+        <tr >
+            <th>Consumption Slab</th>
+            <th>Rate per units</th>
+        </tr>
+        <tr height="40px">
+            <td>First 100 units</td>
+            <td> 5</td>
+        </tr>
+        <tr height="40px">
+            <td>Next 100 units</td>
+            <td>7</td>
+        </tr>
+        <tr height="40px">
+            <td>Above 200 units</td>
+            <td>10</td>
+        </tr>
+      </table>
+        <input id="units" type="number" placeholder="Enter units consumed"><br>
+          <button onclick="calculateBill()">Calculate Bill</button>
+          <p id="billResult"></p>
+        
+  </div>  
+   <script src="./electbill.js"></script>
+</body>
+</html>
